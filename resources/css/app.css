@@ -1,0 +1,52 @@
+/* @import 'tailwindcss'; */
+@import "tailwindcss";
+
+/* @custom-variant dark (&:where(.dark, .dark *)); */
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+h1{
+    font-size: 50px;
+}
+
+form{
+width: 60%;
+margin-left: auto;
+margin-right: auto;
+box-shadow:snow ;
+background-color:dodgerblue;
+border-radius: 25px;
+padding: 25px;
+background-image: url('../itachi.jpg');
+
+}
+
+input{
+    width: 99%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    border-color: black;
+    border:1px solid;
+   
+}
+
+button{
+    border-radius: 15px;
+    background-color:steelblue;
+    width:40%;
+    margin-left: auto;
+    margin-right: auto;
+    display:block;
+    cursor: pointer;
+    padding: 8px;
+}
